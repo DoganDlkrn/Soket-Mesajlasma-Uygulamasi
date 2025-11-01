@@ -1,0 +1,27 @@
+# .NET Build outputs
+bin/
+obj/
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.user
+*.suo
+*.cache
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+*.tmp
+
+# NuGet packages
+*.nupkg
+*.snupkg
+
+# Avalonia assets (eğer ekleyeceksen)
+# Assets/avalonia-logo.ico
+
